@@ -1,5 +1,5 @@
 # Use add development specific css only
-If you are in need of adding external css to your dev environment update the following file with imports and/or css.
+If you are in need of addingcss to your dev environment update the following file with imports and/or css.
 
 ```src/assets/styles/vendor/dev.scss```
 
